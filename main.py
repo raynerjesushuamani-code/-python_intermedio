@@ -1,46 +1,20 @@
-temperatura:float=40.0
-if temperatura > 20:
-    print("alta tempeartura")
+## usando while cree un programa que me de una pregunta paar responder y que solo tengo 3 oportunidades para dar ccon 
+respuesta_correcta = "evelin"
+intentos = 0
 
+while intentos < 3:
+    respuesta = input("como se llama ella ")
 
-temp:int=20
-if temp <30:
-    if temp<10:
-        print("nivel azul mucho frio")
+    if respuesta == respuesta_correcta:
+        print("Correcto ")
+        break
     else:
-        print("nivel normal")
-else:
-    if temp<30:
-        print("nivel naranja")
-    else:
-        print("nivel rojo")
+        intentos += 1
+        print("Respuesta incorrecta.")
 
+        if intentos < 3:
+            print("Te quedan", 3 - intentos, "oportunidades.")
 
-persona1 = input("Persona 1: ")
-persona2 = input("Persona 2: ")
-
-if persona1 == persona2:
-    print("Empate")
-elif persona1 == "piedra" and persona2 == "papel":
-    print("Gana persona 2, papel envuelve piedra")
-elif persona1 == "papel" and persona2 == "tijera":
-    print("Gana persona 2, tijera corta papel")
-elif persona1 == "tijera" and persona2 == "piedra":
-    print("Gana persona 2, piedra aplasta tijera")
-else:
-    print("Gana persona 1")
-
-num1 = int(input("Ingrese el primer número: "))
-num2 = int(input("Ingrese el segundo número: "))
-num3 = int(input("Ingrese el tercer número: "))
-
-minimo = num1
-
-if num2 < minimo:
-    minimo = num2
-
-if num3 < minimo:
-    minimo = num3
-
-print("El mínimo es:", minimo)
-
+if intentos == 3:
+    print("Se acabaron tus oportunidades.")
+    print("La respuesta correcta era:", respuesta_correcta)
