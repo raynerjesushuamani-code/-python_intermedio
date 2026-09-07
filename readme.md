@@ -105,3 +105,57 @@ if intentos == 3:
     print("Se acabaron tus oportunidades.")
     print("La respuesta correcta era:", respuesta_correcta)
 ```
+### la sentencia for 
+pythopn permite recorrer aquellos tipos de datos que sean **iterables**, listas y diccionarios, lgunos ejemplos de tipos de datos que èr,iten ser iterados son: las cadenas de texto listas,ficheros.
+```python
+nombre:=str"gargamel" # string,texto.caderna de texto
+amigos:list[str]=['pepe','lucho','juan'] # lista de texto 
+alumno:dict[str:|str]={
+    "dni":54346347524763576
+    "nombre":"juncito"
+    # diccionario
+}
+```
+a continuacion planteamos un ejemplo en el qeu vamos a recorrer una cadena de texto:
+```python
+texto:str="hola mundo "
+for letra in texto:
+    print(letra)
+```
+la calve para entender el ejercicio es daqrse cuenta que el bucle va tomando en cada iteracon cada uno de los elementos de la variable en el ejemplo `letra` va tomando cada una de las letras que tiene  `rexro` .la variable letrs para tomar cualquier nombre
+**romper un bucle for**
+al igual que while para romper o terminar un bucle `for` debemos usar `break`.
+ *ojo* para realizar la rotura se deeb cimlior una condicional 
+ ```python
+  crea un programa que recora  un texto y que termine la ejecucuioon cuandob encumntra la ltra a 
+texto:str="holis de donde eres y a donde vas "
+for l in texto:
+    print(l)
+    if l == "a":
+        break
+    print(l)
+```
+
+**secuencias de numeros**
+es muy habitual hacer uso de secuencias en bucles , python
+aporta una funcion para realizar  la seuencia de numeros `range()` esta funcion retorna  flujo de numeros en el rango especificado 
+su estructura es la siguiente 
+
+la funcion range puede resivir hasta tre paarmetros posicionales 
+- `start`s e opcional y tine valor por defceto '0' 
+- `stop` es *obligatorio* este valor llega a 1 menos que el valro asignado
+- `step` rd *opcional* y tiene valor pot defecto `1` es el salto y increneta en 1 
+## 1. deseamos mostrar los numeros del 0 al 5 con funcion range 
+
+for numero in range(6):
+    print(numero)
+    print("--------------------------------")
+## deseamos probar el rango de 2 a 6
+for numero in range (2,7):
+    print(numero) 
+    print("--------------------------------")  
+## mostrar los numeros pares que existe entre 1 y 10
+for pares in range (2,11,2):
+    print(pares)
+
+ se sueel utilazar nombre de variables, 'i,'j,k' para lo qeus e denmibna contadores o las variables qeu van despeus del 'ford' 

@@ -1,20 +1,25 @@
-## usando while cree un programa que me de una pregunta paar responder y que solo tengo 3 oportunidades para dar ccon 
-respuesta_correcta = "evelin"
-intentos = 0
+texto:str="hola mundo "
+for letra in texto:
+    print(letra)
 
-while intentos < 3:
-    respuesta = input("como se llama ella ")
-
-    if respuesta == respuesta_correcta:
-        print("Correcto ")
+# crea un programa que recora  un texto y que termine la ejecucuioon cuandob encumntra la ltra a 
+texto:str="holis de donde eres y a donde vas "
+for l in texto:
+    print(l)
+    if l == "a":
         break
-    else:
-        intentos += 1
-        print("Respuesta incorrecta.")
+    print(l)
 
-        if intentos < 3:
-            print("Te quedan", 3 - intentos, "oportunidades.")
+## 1. deseamos mostrar los numeros del 0 al 5 con funcion range 
 
-if intentos == 3:
-    print("Se acabaron tus oportunidades.")
-    print("La respuesta correcta era:", respuesta_correcta)
+for numero in range(6):
+    print(numero)
+    print("--------------------------------")
+## deseamos probar el rango de 2 a 6
+for numero in range (2,7):
+    print(numero) 
+    print("--------------------------------")  
+## mostrar los numeros pares que existe entre 1 y 10
+for pares in range (2,11,2):
+    print(pares)
+
